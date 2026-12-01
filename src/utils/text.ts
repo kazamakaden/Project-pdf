@@ -48,5 +48,7 @@ export function baseNameOf(name: string | undefined | null, size?: string | null
     }
     if (base === before) break;
   }
-  return base.trim() || pretty;
+  // ตัดคำเชื่อมที่ค้างท้ายชื่อ เช่น "... รุ่น" หลังตัดรหัสรุ่นออกแล้ว
+  base = base.replace(/\s*(รุ่น|ขนาด|แบบ|ชนิด)$/u, '').trim();
+  return base || pretty;
 }

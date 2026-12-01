@@ -110,7 +110,7 @@ export function ProductCatalog() {
           <p className="text-sm">ไม่พบสินค้าที่ตรงกับคำค้นหา</p>
         </div>
       ) : (
-        <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="mt-4 divide-y divide-slate-200 border-t border-slate-200 dark:divide-slate-800 dark:border-slate-800">
           {groups.map((variants) => (
             <ProductCard key={variants[0].id} variants={variants} />
           ))}
